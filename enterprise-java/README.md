@@ -26,7 +26,7 @@ CNT 4714 covers the Java enterprise stack used in real-world backend systems. St
 
 ## 💻 Projects
 
-### Project 1 – Multi-Threaded Bank Account Simulator | Score: 100/100
+### Project 1 – Multi-Threaded Bank Account Simulator
 **Description:** Built a Java Swing desktop application simulating concurrent bank account transactions. Multiple threads (depositors and withdrawers) operated on shared account objects simultaneously. Implemented proper synchronization to prevent race conditions and deadlocks.
 
 **Architecture:**
@@ -62,7 +62,7 @@ public class Account {
 
 ---
 
-### Project 2 – JDBC Database Client | Score: 100/100
+### Project 2 – JDBC Database Client
 **Description:** Built a Java Swing application that connects to a MySQL database and allows users to execute arbitrary SQL queries. Featured a split interface: SQL input area on top, results table (JTable) on bottom, and connection configuration panel.
 
 **Features implemented:**
@@ -101,7 +101,7 @@ ResultSet rs = stmt.executeQuery(sql);
 
 ---
 
-### Project 3 – Connection Pooled Multi-User DB App | Score: 100/100
+### Project 3 – Connection Pooled Multi-User DB App
 **Description:** Extended Project 2 with connection pooling (c3p0) to support multiple concurrent users efficiently. Implemented two user tiers (client users vs root/admin) with different permission levels and connection pools.
 
 **Connection pool configuration:**
@@ -121,7 +121,7 @@ cpds.setMaxIdleTime(300);
 
 ---
 
-### Project 4 – Servlet/JSP Web Application | Score: 100/115 → curved to full credit
+### Project 4 – Servlet/JSP Web Application
 **Description:** Deployed a multi-tier web application on Apache Tomcat. Built a full employee management system with servlets handling HTTP POST/GET requests and JSPs rendering the UI.
 
 **Architecture (MVC pattern):**
@@ -146,14 +146,6 @@ Browser → HTTP Request
 
 ---
 
-## 📊 Summary
-| Project | Score |
-|---------|-------|
-| P1: Multi-threaded Bank Simulator | 100/100 |
-| P2: JDBC Database Client | 100/100 |
-| P3: Connection Pooled DB App | 100/100 |
-| P4: Servlet/JSP Web App | 100/115 |
-| **Overall** | See transcript |
 
 ---
 

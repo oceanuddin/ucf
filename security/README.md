@@ -40,7 +40,7 @@ CIS 3360 is the flagship security course in UCF's IT program. It covers both the
 
 ## 💻 Projects & Assignments
 
-### PA01 – Checksum Calculator (C) | Score: 100/100
+### PA01 – Checksum Calculator (C)
 **Description:** Implemented a checksum calculation program in C that reads binary files and computes various checksum algorithms. The program handled both fixed-size and variable-size inputs, performed bitwise operations, and correctly processed edge cases including empty files and maximum-size inputs.
 
 **Skills demonstrated:**
@@ -65,7 +65,7 @@ printf("%08X\n", checksum & 0xFFFFFFFF);
 
 ---
 
-### PA02x – Hill Cipher Implementation (C) | Score: 100/100
+### PA02x – Hill Cipher Implementation (C)
 **Description:** Implemented the Hill cipher — a polygraphic substitution cipher based on linear algebra — in C. The program performed matrix multiplication over the modular arithmetic field (mod 26), supporting both encryption and decryption. Decryption required computing the modular matrix inverse.
 
 **Skills demonstrated:**
@@ -93,7 +93,7 @@ for (int i = 0; i < n; i++) {
 
 ---
 
-### Wireshark Lab – Network Traffic Analysis | Score: 100/100
+### Wireshark Lab – Network Traffic Analysis
 **Description:** Used Wireshark to capture and analyze live network traffic. Identified protocols (TCP, UDP, HTTP, HTTPS, DNS, ARP), inspected packet headers, analyzed a TCP three-way handshake, and examined TLS certificate exchange in an HTTPS session.
 
 **Skills demonstrated:**
@@ -110,7 +110,7 @@ for (int i = 0; i < n; i++) {
 
 ---
 
-### Research Paper (RP1) | Score: 85/100
+### Research Paper (RP1)
 **Description:** Research paper on a current cybersecurity topic (social engineering attacks and phishing defense mechanisms). Covered attack taxonomy, psychological principles exploited, real-world case studies, and technical + non-technical countermeasures.
 
 ---

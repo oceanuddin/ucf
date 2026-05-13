@@ -1,7 +1,7 @@
 # COP 3330 – Object-Oriented Programming
 **University of Central Florida | Spring 2025 | 3 Credits**
 
-> Java object-oriented programming: classes, inheritance, polymorphism, interfaces, generics, collections, exception handling, and software design patterns. Final project scored 100/100.
+> Java object-oriented programming: classes, inheritance, polymorphism, interfaces, generics, collections, exception handling, and software design patterns. Final project.
 
 ---
 
@@ -115,21 +115,21 @@ double avgGPA = students.stream()
 
 ## 💻 Projects & Assignments
 
-### HW1 – Shapes Hierarchy | Score: 100/100
+### HW1 – Shapes Hierarchy
 Implemented a complete shapes inheritance hierarchy:
 - Abstract `Shape` base class with `area()` and `perimeter()` abstract methods
 - Concrete classes: `Circle`, `Rectangle`, `Triangle`, `Square` (extends `Rectangle`)
 - All shapes implement `Comparable<Shape>` by area
 - Program reads shapes from file, adds to `TreeSet` (auto-sorted), prints ranked list
 
-### HW2 – Generic Stack & Queue | Score: 100/100
+### HW2 – Generic Stack & Queue
 Implemented generic `Stack<T>` and `Queue<T>` data structures using both array-based and linked-list-based approaches:
 - `Stack<T>`: `push()`, `pop()`, `peek()`, `isEmpty()`, `size()`
 - `Queue<T>`: `enqueue()`, `dequeue()`, `front()`, `isEmpty()`, `size()`
 - Tested with `Integer`, `String`, and custom `Student` objects
 - Proper exception handling for underflow conditions
 
-### HW3 – Student Database | Score: 100/100
+### HW3 – Student Database
 Built a student management system using Java Collections:
 - `Student` class with fields, constructors, `Comparable` by GPA
 - `StudentDatabase` class backed by `ArrayList<Student>`
@@ -137,7 +137,7 @@ Built a student management system using Java Collections:
 - All data persisted to binary file using `Serialization`
 - Streams API used for all aggregation operations
 
-### HW4 – Lambda Expression Practice | Score: 100/100
+### HW4 – Lambda Expression Practice
 Solved 10 programming exercises using only functional-style Java:
 - Word frequency counter using streams + collectors
 - Finding longest palindrome in a list
@@ -145,7 +145,7 @@ Solved 10 programming exercises using only functional-style Java:
 - Pipeline transformations on collections
 - Custom `Predicate<T>` composition
 
-### Final Project – JavaFX Student GPA Tracker | Score: 100/100
+### Final Project – JavaFX Student GPA Tracker
 **Description:** Built a full JavaFX desktop application for tracking student grades and GPA.
 
 **Features:**
@@ -165,15 +165,6 @@ Controller: MainController.java (handles all UI events)
 
 ---
 
-## 📊 Grades
-| Assignment | Score |
-|-----------|-------|
-| HW1 (Shapes) | 100/100 |
-| HW2 (Generics) | 100/100 |
-| HW3 (Collections) | 100/100 |
-| HW4 (Lambdas) | 100/100 |
-| Final Project | 100/100 |
-| **Overall** | See transcript |
 
 ---
 

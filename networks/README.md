@@ -35,12 +35,12 @@ CNT 3004 provides a thorough grounding in computer networking using the layered 
 
 ## 💻 Labs & Assignments
 
-### Lab 1 – Network Topology Design | Score: 100/100
+### Lab 1 – Network Topology Design
 Designed a small office network with proper subnetting using CIDR notation. Created a network diagram showing router, switch, and host placement. Configured IP address ranges, default gateways, and subnet masks for each network segment.
 
 **Skills:** Network diagramming, CIDR subnetting, IP address planning
 
-### Lab 2 – IP Addressing & Subnetting | Score: 100/100
+### Lab 2 – IP Addressing & Subnetting
 Given a Class C network, divided it into 6 subnets of varying sizes using Variable Length Subnet Masking (VLSM). Calculated network address, broadcast address, usable host range, and subnet mask for each subnet.
 
 **Example VLSM calculation:**
@@ -53,33 +53,20 @@ HR:     192.168.10.96/28  (14 usable hosts)
 Mgmt:   192.168.10.112/29 (6 usable hosts)
 ```
 
-### Lab 3 – TCP/IP Protocol Analysis | Score: 100/100
+### Lab 3 – TCP/IP Protocol Analysis
 Analyzed TCP and UDP traffic using packet captures. Traced a full TCP connection lifecycle (SYN → SYN-ACK → ACK → data transfer → FIN → FIN-ACK → ACK). Identified sequence numbers, acknowledgment numbers, window sizes, and flags.
 
-### Lab 4 – DNS & HTTP Analysis | Score: 100/100
+### Lab 4 – DNS & HTTP Analysis
 Performed DNS lookups using `nslookup` and `dig`. Analyzed HTTP request/response headers. Identified GET vs POST methods, status codes (200, 301, 404, 500), cookie handling, and caching headers.
 
-### Lab 5 – Network Security Concepts | Score: 100/100
+### Lab 5 – Network Security Concepts
 Analyzed firewall rule sets — identified which traffic would be permitted/denied. Configured ACL rules for a simulated network. Described how a VPN tunnel is established using IPSec (IKE phase 1 and 2).
 
-### Lab 6 – Routing Protocols | Score: 100/100
+### Lab 6 – Routing Protocols
 Traced routing table updates using RIP and OSPF. Calculated shortest path using Dijkstra's algorithm for an OSPF topology. Explained BGP path selection attributes (AS path, local preference, MED).
 
 ---
 
-## 📊 Assessments
-| Assessment | Score |
-|-----------|-------|
-| Lab 1 | 100/100 |
-| Lab 2 | 100/100 |
-| Lab 3 | 100/100 |
-| Lab 4 | 100/100 |
-| Lab 5 | 100/100 |
-| Lab 6 | 100/100 |
-| Discussion 1-10 | 8/8 each (all perfect) |
-| Midterm Exam | 180/200 |
-| Final Exam | 280/300 |
-| **Overall** | See transcript |
 
 ---
 

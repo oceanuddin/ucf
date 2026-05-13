@@ -33,7 +33,7 @@ CIS 4004 is the most comprehensive web development course in the UCF IT program.
 
 ## 💻 Assignments
 
-### Assignment 1 – HTML, CSS & Bootstrap Portfolio | Score: (completed)
+### Assignment 1 – HTML, CSS & Bootstrap Portfolio
 **Description:** Built a multi-page personal/professional portfolio website using semantic HTML5, custom CSS3, and Bootstrap 5 responsive components.
 
 **Pages built:**
@@ -96,7 +96,7 @@ CIS 4004 is the most comprehensive web development course in the UCF IT program.
 
 ---
 
-### Assignment 3 – JavaScript Interactive Application | Score: (completed)
+### Assignment 3 – JavaScript Interactive Application
 **Description:** Built a feature-rich single-page application using vanilla JavaScript (no frameworks). Created a task manager / to-do list application.
 
 **Features implemented:**
@@ -173,7 +173,7 @@ function setCookie(name, value, days) {
 
 ---
 
-### Assignment 5 – React Single-Page Application | Score: (completed)
+### Assignment 5 – React Single-Page Application
 **Description:** Built a React SPA — a course grade calculator and GPA tracker.
 
 **Architecture:**

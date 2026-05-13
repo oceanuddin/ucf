@@ -1,7 +1,7 @@
 # CDA 3103C – Computer Logic and Organization
 **University of Central Florida | Spring 2024 | 3 Credits**
 
-> Bridges software and hardware: digital logic design, Boolean algebra, combinational/sequential circuits, computer arithmetic, and MIPS assembly language programming. MIPS project scored 100/100.
+> Bridges software and hardware: digital logic design, Boolean algebra, combinational/sequential circuits, computer arithmetic, and MIPS assembly language programming. MIPS project.
 
 ---
 
@@ -147,8 +147,8 @@ done:
 
 ---
 
-## 💻 MIPS Assembly Project | Score: 100/100
-**Description:** Comprehensive MIPS programming project involving multiple programs of increasing complexity. Demonstrated mastery of MIPS assembly for a grade of 100/100.
+## 💻 MIPS Assembly Project
+**Description:** Comprehensive MIPS programming project involving multiple programs of increasing complexity. Demonstrated mastery of MIPS assembly programming.
 
 **Programs written:**
 1. **Fibonacci sequence** — recursive implementation using `jal`/`jr`, proper `$ra` saving
@@ -186,20 +186,6 @@ recurse:
 
 ---
 
-## 📊 Grades
-| Assignment | Score |
-|-----------|-------|
-| HW1 (Binary Conversions) | 99/100 |
-| HW2 (Logic Basics) | 95/100 |
-| HW3 (Combinational Logic) | 100/100 |
-| HW4 (Sequential/ALU/Booth's) | 70/100 |
-| HW5 (Floating Point) | 75/100 |
-| HW6 (MIPS Basic) | 100/100 |
-| HW7 (MIPS Advanced) | 100/100 |
-| MIPS Project | 100/100 |
-| Midterm Exam | — |
-| Final Exam | — |
-| **Overall** | See transcript |
 
 ---
 

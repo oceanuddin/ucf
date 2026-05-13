@@ -2,7 +2,7 @@
 **Student:** Ocean Uddin | **University:** University of Central Florida
 **Degree:** B.S. Information Technology | **Grad Year:** 2026
 
-> Complete coursework portfolio for UCF's IT program — write-ups, project documentation, code samples, and grades for 14 courses covering cybersecurity, networking, systems, programming, and web development.
+> Complete coursework portfolio for UCF's IT program — write-ups, project documentation, and code samples for 14 courses covering cybersecurity, networking, systems, programming, and web development.
 
 ---
 
@@ -28,19 +28,19 @@
 ---
 
 ## 🔐 Cybersecurity Track Highlights
-- **CIS3360:** Cryptography (AES/RSA/DH), buffer overflows, Wireshark lab — PA01 & PA02x both 100/100
+- **CIS3360:** Cryptography (AES/RSA/DH), buffer overflows, Wireshark lab
 - **CNT3004:** Full TCP/IP stack, subnetting/VLSM, routing protocols — all 6 labs perfect
-- **CDA3103C:** MIPS assembly project 100/100 — transfers to x86/ARM for exploit dev
+- **CDA3103C:** MIPS assembly project — transfers to x86/ARM for exploit dev
 - **COP3223C:** C programming — the language of vulnerabilities (buffer overflows, memory bugs)
 - **CNT4603:** Active Directory, PowerShell automation, GPO security policy
 
 ## 💻 Programming Skills Demonstrated
-- **C:** Data structures (PA3 = 110/100), OS concepts, system programming, cryptography
-- **Java:** OOP (final project 100/100), multithreading, JDBC, enterprise servlets
+- **C:** Data structures, OS concepts, system programming, cryptography
+- **Java:** OOP, multithreading, JDBC, enterprise servlets
 - **JavaScript/React:** Full-stack web app (33-topic JS curriculum), Node.js/Express backend
 - **SQL:** JDBC integration, database design, stored procedures
 - **PowerShell:** AD automation scripts, bulk user creation, system inventory
-- **MIPS Assembly:** Recursive algorithms, sorting, stack management (project 100/100)
+- **MIPS Assembly:** Recursive algorithms, sorting, stack management 
 
 ---
 

@@ -28,7 +28,7 @@ CNT 4603 is the most hands-on course in the UCF IT program. Using Oracle Virtual
 
 ## 💻 Projects
 
-### Project 1 – VM Setup & Windows Server Installation | Score: 20/20
+### Project 1 – VM Setup & Windows Server Installation
 **Objective:** Set up Oracle VirtualBox and install Windows Server 2022. Configure network adapters (NAT + Host-Only), set a static IP address, enable Remote Desktop Protocol (RDP), rename the computer, and set the server time zone.
 
 **Steps completed:**
@@ -44,7 +44,7 @@ CNT 4603 is the most hands-on course in the UCF IT program. Using Oracle Virtual
 
 ---
 
-### Project 2 – Active Directory Domain Services | Score: 100/100
+### Project 2 – Active Directory Domain Services
 **Objective:** Promote the server to a Domain Controller. Create an AD forest and domain. Add Organizational Units (OUs), user accounts, and security groups. Join a Windows 10 client VM to the domain.
 
 **AD structure created:**
@@ -71,7 +71,7 @@ UCF.LOCAL (domain)
 
 ---
 
-### Project 3 – DNS, DHCP & Network Services | Score: 105/105
+### Project 3 – DNS, DHCP & Network Services
 **Objective:** Configure DNS (forward/reverse lookup zones) and DHCP server with scopes, reservations, and options.
 
 **DNS configuration:**
@@ -90,7 +90,7 @@ UCF.LOCAL (domain)
 
 ---
 
-### Project 4 – Group Policy Objects (GPO) | Score: 90/100
+### Project 4 – Group Policy Objects (GPO)
 **Objective:** Create and link GPOs to enforce security settings, desktop policies, and software restrictions across the domain.
 
 **GPOs created and configured:**
@@ -103,7 +103,7 @@ Verified GPO application with `gpresult /r` from client machine.
 
 ---
 
-### Project 5 – PowerShell Automation | Score: 100/100
+### Project 5 – PowerShell Automation
 **Objective:** Write PowerShell scripts to automate common sysadmin tasks.
 
 **Scripts written:**
@@ -146,7 +146,7 @@ Get-ADUser -Filter {LastLogonDate -lt $cutoffDate -and Enabled -eq $true} |
 
 ---
 
-### Project 6 – Monitoring, Backup & Recovery | Score: 100/100
+### Project 6 – Monitoring, Backup & Recovery
 **Objective:** Configure Windows Server Backup, set up Event Viewer monitoring, create performance baselines, and test recovery procedures.
 
 **Completed tasks:**
@@ -159,16 +159,6 @@ Get-ADUser -Filter {LastLogonDate -lt $cutoffDate -and Enabled -eq $true} |
 
 ---
 
-## 📊 Summary
-| Project | Score |
-|---------|-------|
-| P1: VM Setup | 20/20 |
-| P2: Active Directory | 100/100 |
-| P3: DNS & DHCP | 105/105 |
-| P4: Group Policy | 90/100 |
-| P5: PowerShell | 100/100 |
-| P6: Monitoring & Backup | 100/100 |
-| **Overall** | See transcript |
 
 ---
 

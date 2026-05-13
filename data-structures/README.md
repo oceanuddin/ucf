@@ -1,7 +1,7 @@
 # COP 3502C – Computer Science 1
 **University of Central Florida | Summer 2025 | 3 Credits**
 
-> Comprehensive data structures course in C: linked lists, stacks, queues, binary search trees, AVL trees, tries, heaps, hash tables, and sorting algorithms. Four programming assignments — PA3 scored 110/100 (extra credit).
+> Comprehensive data structures course in C: linked lists, stacks, queues, binary search trees, AVL trees, tries, heaps, hash tables, and sorting algorithms. Four programming assignments — PA3.
 
 ---
 
@@ -38,7 +38,7 @@ COP 3502C is one of the most technically demanding courses in the UCF IT program
 
 ## 💻 Programming Assignments
 
-### PA1 – Linked List Operations | Score: 100/100
+### PA1 – Linked List Operations
 **Description:** Implemented a singly linked list with full functionality for managing a sorted list of student records.
 
 **Functions implemented:**
@@ -64,7 +64,7 @@ void reverse_list(Student **head);
 
 ---
 
-### PA2 – Binary Search Tree | Score: 100/100
+### PA2 – Binary Search Tree
 **Description:** Implemented a complete BST supporting insert, search, delete (all 3 cases), and traversals. Applied to build an inventory management system from a data file.
 
 **Functions implemented:**
@@ -108,7 +108,7 @@ BST_Node* delete(BST_Node *root, int key) {
 
 ---
 
-### PA3 – AVL Tree | Score: 110/100 ⭐ (extra credit)
+### PA3 – AVL Tree
 **Description:** Implemented a self-balancing AVL tree. After every insert/delete, the tree automatically rebalances using rotations to maintain O(log n) height.
 
 **Rotations implemented:**
@@ -150,7 +150,7 @@ AVL_Node* rebalance(AVL_Node *node) {
 
 ---
 
-### PA4 – Hash Table with Chaining | Score: 100/100
+### PA4 – Hash Table with Chaining
 **Description:** Implemented a hash table using separate chaining (linked lists at each bucket). Applied to build a word frequency counter on a large text corpus.
 
 **Implementation:**
